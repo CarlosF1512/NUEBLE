@@ -1,0 +1,19 @@
+# Aquí se agregan las dependencias necesarias para el proyecto NUEBLE #
+# Manejo de datos y análisis estadístico #
+numpy
+pandas
+# Visualización de datos #
+seaborn
+matplotlib
+# Frameworks de aprendizaje automático #
+scikit-learn
+tensorflow
+keras
+scipy
+statsmodels
+prophet
+# Otras dependencias útiles #
+jupyter
+prettytable
+openpyxl
+adtk
